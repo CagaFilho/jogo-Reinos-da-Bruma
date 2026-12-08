@@ -1,0 +1,378 @@
+# DOCUMENTAÇÃO TÉCNICA E FUNCIONAL
+# REINOS DA BRUMA
+**Descrição das funcionalidades, integração entre HTML, CSS e JavaScript e possibilidades de expansão**
+
+## 1. Introdução
+
+Reinos da Bruma é uma aplicação de jogo digital desenvolvida no formato de RPG estratégico 2D, com temática de fantasia medieval e atmosfera sombria.
+
+A aplicação apresenta um sistema de combate tático por turnos, no qual o jogador controla unidades em um tabuleiro, utiliza cartas para executar ações e enfrenta inimigos controlados pelo próprio sistema.
+
+O projeto foi desenvolvido utilizando tecnologias fundamentais para aplicações web: HTML, CSS e JavaScript. Sua estrutura permite que o jogo seja executado diretamente em um navegador, sem a necessidade de instalação de um programa independente.
+
+O objetivo principal da aplicação é proporcionar uma experiência estratégica, na qual o jogador precisa administrar seus recursos, posicionar suas unidades e escolher adequadamente suas ações durante os confrontos.
+
+## 2. Estrutura e tecnologias utilizadas
+
+A aplicação utiliza três tecnologias principais, cada uma responsável por uma parte do funcionamento do jogo.
+
+### 2.1. HTML — Estrutura da aplicação
+
+O HTML é responsável por organizar os elementos que compõem a interface do jogo.
+
+Ele estabelece a estrutura na qual os elementos visuais e interativos são apresentados, permitindo que o navegador identifique e organize as diferentes partes da aplicação.
+
+Entre os elementos que compõem a interface estão:
+
+- Área principal do jogo.
+- Tabuleiro de batalha.
+- Elementos relacionados às unidades.
+- Área de cartas.
+- Indicadores de energia.
+- Elementos de informação e mensagens.
+- Camadas de interface utilizadas para apresentar resultados da partida.
+
+O HTML funciona como a estrutura fundamental sobre a qual os outros recursos são aplicados.
+
+### 2.2. CSS — Aparência visual
+
+O CSS é responsável pela apresentação visual da aplicação.
+
+Sua função é transformar a estrutura HTML em uma interface organizada e visualmente coerente com a identidade de Reinos da Bruma.
+
+Entre suas responsabilidades estão:
+
+- Definição de cores.
+- Organização dos elementos na tela.
+- Dimensionamento dos componentes.
+- Posicionamento do tabuleiro e das unidades.
+- Formatação das cartas.
+- Estilização dos indicadores.
+- Aparência das mensagens e telas de resultado.
+- Efeitos visuais e estados dos elementos interativos.
+
+A identidade visual utiliza uma estética de fantasia medieval sombria, buscando transmitir uma atmosfera misteriosa.
+
+### 2.3. JavaScript — Funcionamento e lógica
+
+O JavaScript é responsável por implementar as regras e funcionalidades do jogo.
+
+Enquanto o HTML organiza os elementos e o CSS determina sua aparência, o JavaScript controla o comportamento da aplicação.
+
+É por meio dele que acontecem operações como:
+
+- Controle das unidades.
+- Movimentação pelo tabuleiro.
+- Execução dos ataques.
+- Utilização das cartas.
+- Gerenciamento de energia.
+- Processamento das ações dos inimigos.
+- Atualização das informações da partida.
+- Identificação das condições de vitória e derrota.
+- Reinicialização do jogo.
+
+O JavaScript também permite que os elementos HTML sejam atualizados dinamicamente, sem a necessidade de recarregar a página a cada ação.
+
+## 3. Funcionalidades implementadas
+
+### 3.1. Tabuleiro de batalha
+
+O jogo possui um tabuleiro tático organizado em uma grade de 5×5 posições.
+
+Essa estrutura permite distribuir as unidades pelo campo de batalha e estabelecer suas posições durante os confrontos.
+
+Cada posição representa um espaço que pode ser utilizado para organizar as unidades.
+
+O tabuleiro é um dos principais elementos da aplicação, pois concentra a interação estratégica entre o jogador e os inimigos.
+
+Sua integração com JavaScript permite atualizar a disposição das unidades conforme as ações realizadas.
+
+### 3.2. Sistema de unidades
+
+O sistema de unidades permite que personagens e inimigos participem das batalhas.
+
+As unidades representam os elementos controláveis ou adversários presentes no campo de combate.
+
+Elas estão integradas à lógica do jogo, permitindo que suas posições e ações sejam consideradas durante a execução das batalhas.
+
+Esse sistema é fundamental para conectar a movimentação, os ataques e a inteligência artificial dos adversários.
+
+### 3.3. Sistema de movimentação
+
+A movimentação permite alterar a posição das unidades dentro do tabuleiro.
+
+Essa funcionalidade está relacionada à estrutura da grade e à lógica de controle implementada em JavaScript.
+
+Quando uma movimentação é realizada, o sistema precisa atualizar a posição correspondente e refletir essa alteração na interface.
+
+A movimentação também possui importância estratégica, pois o posicionamento das unidades influencia as possibilidades de ação durante o combate.
+
+### 3.4. Sistema de ataques
+
+O sistema de ataques permite que as unidades realizem ações ofensivas contra seus adversários.
+
+A execução dessas ações é controlada pelo JavaScript, que processa os comandos e atualiza o estado da batalha.
+
+O sistema de ataques está integrado à movimentação, às unidades e à sequência de turnos.
+
+Essa integração permite que as ações do jogador e dos inimigos façam parte de um mesmo fluxo de combate.
+
+### 3.5. Sistema de cartas
+
+O jogo apresenta um sistema de cartas utilizado durante as batalhas.
+
+As cartas representam possibilidades de ações estratégicas e estão integradas ao funcionamento do combate.
+
+O jogador pode interagir com as cartas disponíveis para executar suas ações, de acordo com as regras estabelecidas pela aplicação.
+
+A interface HTML apresenta as cartas, enquanto o CSS determina sua aparência e o JavaScript controla sua utilização.
+
+Esse sistema é especialmente importante porque acrescenta variedade às decisões do jogador, evitando que o combate dependa exclusivamente de ataques convencionais.
+
+### 3.6. Sistema de energia
+
+O sistema de energia funciona como um recurso utilizado para controlar as ações disponíveis durante a partida.
+
+Ele está integrado ao sistema de cartas e às demais mecânicas de combate.
+
+O JavaScript controla o gerenciamento desse recurso, permitindo que as ações considerem a quantidade de energia disponível.
+
+A interface apresenta as informações necessárias para que o jogador acompanhe esse recurso durante a batalha.
+
+### 3.7. Inteligência artificial dos inimigos
+
+A aplicação possui um sistema de inteligência artificial responsável por controlar as ações dos adversários.
+
+Isso permite que os inimigos participem ativamente dos confrontos sem depender de comandos diretos do jogador.
+
+O JavaScript executa a lógica responsável pelas ações dos adversários, integrando esse comportamento ao sistema de combate.
+
+Essa funcionalidade é essencial para transformar o jogo em uma experiência interativa, na qual o jogador precisa reagir às decisões tomadas pelo sistema.
+
+### 3.8. Sistema de registro de acontecimentos (log)
+
+O jogo possui uma área destinada ao registro de acontecimentos durante a partida.
+
+Esse recurso apresenta informações relacionadas às ações realizadas e aos eventos ocorridos no combate.
+
+O log funciona como um histórico de acontecimentos, permitindo acompanhar melhor o desenvolvimento da batalha.
+
+Sua atualização é realizada por meio do JavaScript, que registra as informações e as apresenta na interface HTML.
+
+### 3.9. Sistema de vitória e derrota
+
+A aplicação possui um sistema responsável por identificar os resultados dos confrontos.
+
+Quando uma condição de encerramento da partida é alcançada, o jogo apresenta uma interface de resultado por meio de uma camada visual chamada overlay.
+
+Essa camada permite apresentar informações relacionadas à vitória ou à derrota.
+
+A utilização do overlay possibilita exibir o resultado sem precisar abandonar completamente a estrutura da aplicação.
+
+### 3.10. Sistema de reinicialização
+
+O jogo possui uma funcionalidade de reinicialização que permite começar uma nova partida.
+
+Essa função é importante porque possibilita repetir os confrontos sem precisar atualizar manualmente a página.
+
+O JavaScript é responsável por executar a lógica de reinicialização e restabelecer as condições iniciais da partida.
+
+## 4. Integração entre HTML, CSS e JavaScript
+
+A integração entre as três tecnologias é o que permite que Reinos da Bruma funcione como uma aplicação interativa.
+
+Cada tecnologia possui uma responsabilidade específica, mas todas trabalham em conjunto.
+
+### 4.1. Como acontece a integração
+
+O funcionamento pode ser compreendido da seguinte maneira:
+
+1. O navegador interpreta o HTML e constrói a estrutura da página.
+2. O CSS é aplicado aos elementos, definindo sua aparência e organização.
+3. O JavaScript é executado e prepara as regras e funcionalidades do jogo.
+4. Os elementos da interface passam a responder às interações do jogador.
+5. O JavaScript processa as ações e modifica os dados da partida.
+6. As alterações são refletidas nos elementos HTML, mantendo a interface atualizada.
+
+Por exemplo, quando uma ação de combate é executada, o JavaScript processa a operação e atualiza os dados correspondentes. Em seguida, a interface apresenta o novo estado da partida.
+
+Dessa maneira, o jogador consegue visualizar o resultado de suas ações sem precisar recarregar o navegador.
+
+### 4.2. Integração em um único arquivo
+
+A versão desenvolvida utiliza um arquivo principal chamado `index.html`, que reúne a estrutura HTML, os estilos CSS e o código JavaScript.
+
+Essa organização facilita a execução e o compartilhamento do projeto, pois reduz a necessidade de administrar diversos arquivos separados.
+
+O navegador consegue interpretar as diferentes partes do documento e executar suas respectivas responsabilidades.
+
+Entretanto, essa organização pode dificultar a manutenção quando o projeto cresce, pois o código fica concentrado em um único arquivo.
+
+## 5. Fluxo geral de execução da aplicação
+
+O funcionamento geral de Reinos da Bruma pode ser dividido em algumas etapas.
+
+**Etapa 1 — Inicialização**
+
+O jogador abre o arquivo no navegador. O navegador interpreta a estrutura HTML, aplica os estilos CSS e executa o JavaScript.
+
+**Etapa 2 — Preparação da partida**
+
+O sistema inicializa os elementos necessários para o funcionamento do jogo, incluindo o tabuleiro, as unidades, as cartas e os recursos de combate.
+
+**Etapa 3 — Interação do jogador**
+
+O jogador realiza suas ações por meio dos elementos interativos da interface.
+
+**Etapa 4 — Processamento das ações**
+
+O JavaScript interpreta as interações e executa as regras correspondentes, atualizando os dados da partida.
+
+**Etapa 5 — Resposta dos adversários**
+
+A inteligência artificial executa as ações dos inimigos, dando continuidade ao confronto.
+
+**Etapa 6 — Atualização da interface**
+
+As informações modificadas são apresentadas nos elementos HTML, permitindo que o jogador acompanhe o resultado das ações.
+
+**Etapa 7 — Encerramento**
+
+Quando uma condição de vitória ou derrota é identificada, o sistema apresenta o resultado por meio da interface de encerramento.
+
+**Etapa 8 — Reinicialização**
+
+O jogador pode utilizar a funcionalidade de reinicialização para iniciar outro confronto.
+
+## 6. Possibilidades de ampliação e melhorias futuras
+
+Apesar de apresentar uma estrutura funcional de combate estratégico, Reinos da Bruma possui diversas possibilidades de expansão.
+
+As melhorias podem ser implementadas gradualmente, preservando as funcionalidades existentes.
+
+### 6.1. Expansão do sistema de cartas
+
+Uma possibilidade é ampliar a coleção de cartas, adicionando novas categorias, habilidades e efeitos.
+
+Também seria interessante implementar:
+
+- Sistema de raridade.
+- Cartas desbloqueáveis.
+- Cartas especiais.
+- Construção de baralhos personalizados.
+- Combinações entre cartas.
+- Efeitos visuais específicos para cada habilidade.
+
+Essas melhorias aumentariam a variedade estratégica e a capacidade de personalização do jogador.
+
+### 6.2. Novas unidades e inimigos
+
+O sistema de unidades poderia receber novos personagens, criaturas e adversários.
+
+Cada unidade poderia possuir atributos próprios, habilidades especiais e comportamentos diferentes.
+
+Também seria possível implementar classes, como guerreiros, magos, arqueiros e criaturas mágicas.
+
+Isso permitiria criar confrontos mais variados e interessantes.
+
+### 6.3. Melhorias na inteligência artificial
+
+A inteligência artificial poderia receber comportamentos mais elaborados.
+
+Entre as possibilidades estão:
+
+- Inimigos que priorizam unidades com pouca vida.
+- Adversários que utilizam habilidades defensivas.
+- Inimigos que procuram melhores posições no tabuleiro.
+- Diferentes níveis de dificuldade.
+- Chefes com padrões de comportamento próprios.
+
+Essas melhorias tornariam os combates mais desafiadores e estratégicos.
+
+### 6.4. Sistema de progressão
+
+Uma expansão importante seria implementar um sistema de progressão do personagem.
+
+Esse sistema poderia incluir:
+
+- Experiência.
+- Níveis.
+- Atributos evolutivos.
+- Habilidades desbloqueáveis.
+- Equipamentos.
+- Armas e armaduras.
+- Recompensas por batalhas.
+
+Com isso, o jogador teria objetivos de longo prazo e motivos para continuar explorando o universo do jogo.
+
+### 6.5. Exploração e mundo aberto
+
+Outra possibilidade seria ampliar o jogo para além das batalhas.
+
+Poderiam ser desenvolvidos mapas exploráveis, regiões diferentes, cidades, florestas, cavernas e ruínas.
+
+Também seria possível adicionar NPCs, diálogos, missões principais e secundárias.
+
+Essa expansão aproximaria Reinos da Bruma de um RPG de aventura mais completo.
+
+### 6.6. Sistema de salvamento
+
+Uma melhoria técnica importante seria implementar um sistema de salvamento de progresso.
+
+O armazenamento local do navegador, por meio do localStorage, poderia ser utilizado para guardar informações como:
+
+- Progresso do jogador.
+- Cartas desbloqueadas.
+- Unidades disponíveis.
+- Configurações.
+- Progresso de campanhas.
+
+Isso permitiria continuar uma partida posteriormente, sem precisar começar novamente.
+
+### 6.7. Organização do código
+
+Conforme o projeto crescer, seria interessante separar o código em arquivos específicos.
+
+Uma estrutura futura poderia ser:
+
+- `index.html`: estrutura principal da aplicação.
+- `style.css`: estilos visuais.
+- `game.js`: controle geral do jogo.
+- `combat.js`: lógica dos combates.
+- `cards.js`: gerenciamento das cartas.
+- `units.js`: informações e comportamentos das unidades.
+- `ai.js`: inteligência artificial dos inimigos.
+- `interface.js`: atualização e controle da interface.
+
+Essa organização facilitaria a manutenção, a identificação de erros e a implementação de novas funcionalidades.
+
+### 6.8. Melhorias visuais e sonoras
+
+A apresentação visual também poderia receber melhorias.
+
+Entre as possibilidades estão:
+
+- Animações de movimentação.
+- Efeitos de ataques.
+- Partículas mágicas.
+- Efeitos de iluminação.
+- Transições entre telas.
+- Trilha sonora temática.
+- Efeitos sonoros para as ações.
+- Animações especiais para chefes.
+
+Esses recursos aumentariam a imersão e contribuiriam para a identidade visual do jogo.
+
+## 7. Considerações finais
+
+Reinos da Bruma demonstra como HTML, CSS e JavaScript podem trabalhar em conjunto para desenvolver uma aplicação interativa com sistemas de lógica e jogabilidade.
+
+O HTML fornece a estrutura da interface, o CSS estabelece a apresentação visual e o JavaScript controla as regras e o comportamento do jogo.
+
+A integração dessas tecnologias permite que o jogador interaja com o tabuleiro, utilize cartas, controle unidades e participe de batalhas contra adversários controlados pelo sistema.
+
+Além das funcionalidades já desenvolvidas, o projeto apresenta possibilidades de expansão em diferentes áreas, como progressão, exploração, inteligência artificial, personalização e apresentação audiovisual.
+
+Portanto, Reinos da Bruma pode ser considerado uma base para o desenvolvimento de um RPG estratégico mais amplo, mantendo sua identidade de fantasia medieval sombria e ampliando gradualmente suas funcionalidades.
+
+**O desenvolvimento futuro deverá priorizar a estabilidade das funcionalidades existentes, a organização do código e a implementação de novos recursos sem comprometer os sistemas já estabelecidos.**
